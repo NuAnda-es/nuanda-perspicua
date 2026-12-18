@@ -62,7 +62,7 @@ L'apartat de Core Web Vitals mostra les dades reals dels usuaris, LCP, INP, CLS,
 
 Cada taula s'exporta a Excel, fins a 25.000 files, i cada informe es desa en PDF, a punt per enviar-lo a un client o presentar-lo en una reunió.
 
-Les dades es queden al teu ordinador: el programa les llegeix de Google i no les envia a ningú més. És per a Windows, Mac i app Android, i a Windows s'instal·la amb un instal·lador en quatre idiomes. Si a més vols aparèixer a les respostes dels assistents d'intel·ligència artificial, fes un cop d'ull al GEO o SEO per a IA.
+Les dades es queden al teu ordinador: el programa les llegeix de Google i no les envia a ningú més. És per a Windows, Mac i app Android, i a Windows i a Mac s'instal·la amb un instal·lador en quatre idiomes. Si a més vols aparèixer a les respostes dels assistents d'intel·ligència artificial, fes un cop d'ull al GEO o SEO per a IA.
 
 ## Com es fa servir
 
@@ -123,7 +123,13 @@ No. El programa llegeix les dades de Google i no les envia a tercers.
 Sí. Les taules s'exporten a Excel, fins a 25.000 files, i els informes es desen en PDF.
 
 **En quins dispositius funciona?**  
-Per a Windows, Mac i app Android.
+A Windows, a Mac amb xip Apple (M1 o posterior) i macOS 13 o posterior, i al mòbil amb l'app per a Android.
+
+**Què faig si el Mac no obre l'instal·lador?**  
+L'instal·lador per a Mac no porta certificat d'Apple: se signa al teu propi Mac durant la instal·lació. La primera vegada, fes doble clic al fitxer .pkg i tanca l'avís de macOS. Després ves a Configuració del Sistema › Privacitat i seguretat, fes clic a «Obre igualment» i confirma amb la contrasenya del Mac.
+
+**Què porta la versió 2.0.7?**  
+És la primera versió per a Mac i estrena un logotip nou. A més, l'app per a Android (versió 2.0.11), en revisió a Google Play, s'activa amb el mateix codi de prova de 3 dies o de llicència que reps per correu, i et deixa triar l'idioma des de la primera pantalla.
 
 **Es pot adaptar a les necessitats de la meva empresa?**  
 Sí. Si ens ho demanes, adaptem el programa o en fem una versió a mida per a les teves necessitats. Ho fem amb el servei de programari a mida.

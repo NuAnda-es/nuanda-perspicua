@@ -73,7 +73,7 @@ Cualquier tabla se exporta a Excel, hasta 25.000 filas, para trabajarla a tu man
 
 ## Windows, Mac, Android y tus datos
 
-NuAnda Perspicua funciona en Windows y en Mac, y también como app para Android. El programa está en español, catalán, italiano e inglés.
+NuAnda Perspicua funciona en Windows y en Mac, con un instalador para cada sistema, y también como app para Android. El programa está en español, catalán, italiano e inglés.
 
 Los datos se quedan en tu ordenador o en tu móvil: el programa los lee de Google y no los envía a terceros. Si además quieres aparecer en las respuestas de los asistentes de inteligencia artificial, echa un vistazo al GEO o SEO para IA.
 
@@ -138,7 +138,13 @@ Exportas las tablas a Excel, hasta 25.000 filas, o guardas los informes en PDF, 
 En tu ordenador o en tu móvil. El programa lee los datos de Google y no los envía a terceros.
 
 **¿En qué dispositivos funciona?**  
-En Windows y en Mac, y en el móvil con la app para Android.
+En Windows, en Mac con chip Apple (M1 o posterior) y macOS 13 o posterior, y en el móvil con la app para Android.
+
+**¿Qué hago si el Mac no abre el instalador?**  
+El instalador para Mac no lleva certificado de Apple: se firma en tu propio Mac durante la instalación. La primera vez, haz doble clic en el archivo .pkg y cierra el aviso de macOS. Después ve a Ajustes del Sistema › Privacidad y seguridad, pulsa «Abrir igualmente» y confirma con la contraseña del Mac.
+
+**¿Qué trae la versión 2.0.7?**  
+Es la primera versión para Mac y estrena un logotipo nuevo. Además, la app para Android (versión 2.0.11), en revisión en Google Play, se activa con el mismo código de prueba de 3 días o de licencia que te llega por correo, y deja elegir el idioma desde la primera pantalla.
 
 ## ¿Has encontrado un error o quieres una función?
 

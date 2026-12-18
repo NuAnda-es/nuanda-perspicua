@@ -62,7 +62,7 @@ La sezione Core Web Vitals mostra i dati reali degli utenti, LCP, INP, CLS, FCP 
 
 Ogni tabella si esporta in Excel, fino a 25.000 righe, e ogni report si salva in PDF, pronto da inviare a un cliente o da presentare in una riunione.
 
-I dati restano sul tuo computer: il programma li legge da Google e non li invia a nessun altro. È per Windows, Mac e app Android, e su Windows si installa con un installatore in quattro lingue. Se vuoi comparire anche nelle risposte degli assistenti di intelligenza artificiale, dai un'occhiata al GEO o SEO per l'IA.
+I dati restano sul tuo computer: il programma li legge da Google e non li invia a nessun altro. È per Windows, Mac e app Android, e su Windows e su Mac si installa con un installatore in quattro lingue. Se vuoi comparire anche nelle risposte degli assistenti di intelligenza artificiale, dai un'occhiata al GEO o SEO per l'IA.
 
 ## Come si usa
 
@@ -123,7 +123,13 @@ No. Il programma legge i dati da Google e non li invia a terzi.
 Sì. Le tabelle si esportano in Excel, fino a 25.000 righe, e i report si salvano in PDF.
 
 **Su quali dispositivi funziona?**  
-Per Windows, Mac e app Android.
+Su Windows, su Mac con chip Apple (M1 o successivo) e macOS 13 o successivo, e sul telefono con l'app per Android.
+
+**Cosa faccio se il Mac non apre l'installatore?**  
+L'installatore per Mac non ha un certificato Apple: viene firmato sul tuo Mac durante l'installazione. La prima volta fai doppio clic sul file .pkg e chiudi l'avviso di macOS. Poi vai in Impostazioni di Sistema › Privacy e sicurezza, fai clic su «Apri comunque» e conferma con la password del Mac.
+
+**Cosa porta la versione 2.0.7?**  
+È la prima versione per Mac e ha un logo nuovo. Inoltre l'app per Android (versione 2.0.11), in revisione su Google Play, si attiva con lo stesso codice di prova di 3 giorni o di licenza che ricevi per email, e ti fa scegliere la lingua già dalla prima schermata.
 
 **Si può adattare alle esigenze della mia azienda?**  
 Su richiesta sì: adattiamo il programma o ne realizziamo una versione su misura per le tue esigenze, con il servizio di software su misura.
