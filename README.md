@@ -146,6 +146,22 @@ El instalador para Mac no lleva certificado de Apple: se firma en tu propio Mac 
 **¿Qué trae la versión 2.0.7?**  
 Es la primera versión para Mac y estrena un logotipo nuevo. Además, la app para Android (versión 2.0.11), en revisión en Google Play, se activa con el mismo código de prueba de 3 días o de licencia que te llega por correo, y deja elegir el idioma desde la primera pantalla.
 
+## Novedades
+
+**Versión actual: 2.2.3** (22/12/2026). Todas las versiones: [CHANGELOG.md](CHANGELOG.md).
+
+### 2.2.3 · 22/12/2026
+
+- Haz clic en el número de versión, abajo, para buscar actualizaciones: el programa siempre te responde.
+
+### 2.2.2 · 22/12/2026
+
+- Solo para Windows: actualización más segura. Si algo falla, se conserva entera la versión anterior.
+
+### 2.2.1 · 22/12/2026
+
+- Solo para Mac: el programa ahora arranca correctamente.
+
 ## ¿Has encontrado un error o quieres una función?
 
 Abre un aviso en [Issues](../../issues) indicando versión del programa, sistema y qué ha pasado. No pongas contraseñas ni datos de acceso.

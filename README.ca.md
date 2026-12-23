@@ -134,6 +134,22 @@ L'instal·lador per a Mac no porta certificat d'Apple: se signa al teu propi Mac
 **Es pot adaptar a les necessitats de la meva empresa?**  
 Sí. Si ens ho demanes, adaptem el programa o en fem una versió a mida per a les teves necessitats. Ho fem amb el servei de programari a mida.
 
+## Novetats
+
+**Versió actual: 2.2.3** (22/12/2026). Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+
+### 2.2.3 · 22/12/2026
+
+- Fes clic al número de versió, a baix, per buscar actualitzacions: el programa sempre et respon.
+
+### 2.2.2 · 22/12/2026
+
+- Només per a Windows: actualització més segura. Si alguna cosa falla, es conserva sencera la versió anterior.
+
+### 2.2.1 · 22/12/2026
+
+- Només per a Mac: el programa ara arrenca correctament.
+
 ## Has trobat un error o vols una funció?
 
 Obre un avís a [Issues](../../issues) indicant la versió del programa, el sistema i què ha passat. No hi posis contrasenyes ni dades d'accés.

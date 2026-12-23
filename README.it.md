@@ -134,6 +134,22 @@ L'installatore per Mac non ha un certificato Apple: viene firmato sul tuo Mac du
 **Si può adattare alle esigenze della mia azienda?**  
 Su richiesta sì: adattiamo il programma o ne realizziamo una versione su misura per le tue esigenze, con il servizio di software su misura.
 
+## Novità
+
+**Versione attuale: 2.2.3** (22/12/2026). Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
+
+### 2.2.3 · 22/12/2026
+
+- Un clic sul numero della versione, in basso, cerca gli aggiornamenti: il programma ti risponde sempre.
+
+### 2.2.2 · 22/12/2026
+
+- Solo per Windows: aggiornamento più sicuro. Se qualcosa non riesce, resta la versione di prima, intera.
+
+### 2.2.1 · 22/12/2026
+
+- Solo per Mac: il programma ora si avvia correttamente.
+
 ## Hai trovato un errore o vuoi una funzione?
 
 Apri una segnalazione in [Issues](../../issues) indicando versione del programma, sistema e cosa è successo. Non inserire password né dati di accesso.
